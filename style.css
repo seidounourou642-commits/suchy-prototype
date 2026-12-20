@@ -29,10 +29,12 @@ canvas {
   background: #182228;
   border: 3px solid #3a4a54;
   border-radius: 12px;
+  cursor: crosshair;
 }
 
-p {
+.controls {
   color: #c8d0d4;
+  line-height: 1.6;
 }
 
 kbd {
